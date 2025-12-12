@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devzur - Innovation that matters</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Icons (Optional, using simple SVGs inline for reliability but linking CDN just in case) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- 3D Background Container -->
+    <div id="canvas-container"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">DEVZUR</a>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="#contact" class="btn btn-outline">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section">
+        <div class="container hero-content">
+            <h1 class="hero-title">Innovation that <span class="text-highlight">matters</span></h1>
+            <h2 class="hero-subtitle">We Build Digital Experiences That Last</h2>
+            <p class="hero-text">From software development to digital marketing, we deliver modern solutions that
+                transform businesses.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Start Your Project</a>
+                <a href="#projects" class="btn btn-secondary">Our Work</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content Hook -->
+    <main id="main-content">
+        <!-- SECTON 2: WHAT WE DO -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">What We Do</h2>
+                </div>
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="card-glow"></div>
+                        <div class="icon-box">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Custom Software Development</h3>
+                        <p>Modern software, web apps, and mobile apps built for performance and scale.</p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="card-glow"></div>
+                        <div class="icon-box">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3>Social Media Marketing</h3>
+                        <p>Content creation, branding, reels, ad campaigns, and complete social media management.</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="card-glow"></div>
+                        <div class="icon-box">
+                            <i class="fas fa-print"></i>
+                        </div>
+                        <h3>Offline Campaigns</h3>
+                        <p>Outdoor advertising, print materials, brand activations, and offline marketing solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: ABOUT DEVZUR -->
+        <section id="about" class="section section-darker">
+            <div class="container">
+                <div class="about-layout">
+                    <div class="about-text">
+                        <h2 class="section-title">Who we <span class="text-highlight">are?</span></h2>
+                        <p class="section-desc">
+                            We are a team of passionate developers and marketing experts dedicated to helping businesses
+                            thrive in the digital landscape. Our innovative approach combines technical excellence with
+                            creative strategy.
+                        </p>
+                        <a href="#about-more" class="btn btn-outline">Read More</a>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-target="150">0</h3>
+                            <span class="stat-label">Projects Delivered</span>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-target="80">0</h3>
+                            <span class="stat-label">Clients Served</span>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-target="4">0</h3>
+                            <span class="stat-label">Years of Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: WHY CHOOSE US -->
+        <section id="why-choose" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Why Choose Us</h2>
+                    <p class="section-subtitle">"We deliver exceptional results through our proven approach and
+                        commitment to excellence."</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>Innovative Solutions</h3>
+                        <div class="line-sep"></div>
+                        <p>Cutting-edge technology and creative approaches to solve complex challenges.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Creative Approach</h3>
+                        <div class="line-sep"></div>
+                        <p>Unique and engaging designs that capture your brand's essence.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Trusted Partnership</h3>
+                        <div class="line-sep"></div>
+                        <p>Long-term relationships built on trust, transparency, and mutual success.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Proven Results</h3>
+                        <div class="line-sep"></div>
+                        <p>Delivering successful projects that drive real business growth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SECTION 5: PARTNERS -->
+        <section id="partners" class="section section-darker" style="padding: 4rem 0;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Partners</h2>
+                    <p class="section-subtitle">Trusted by leading companies worldwide.</p>
+                </div>
+                <div class="partners-wrapper">
+                    <div class="partners-track">
+                        <!-- Logos -->
+                        <div class="partner-item">LOGO 1</div>
+                        <div class="partner-item">LOGO 2</div>
+                        <div class="partner-item">LOGO 3</div>
+                        <div class="partner-item">LOGO 4</div>
+                        <div class="partner-item">LOGO 5</div>
+                        <div class="partner-item">LOGO 6</div>
+                        <div class="partner-item">LOGO 7</div>
+                        <!-- Duplicates -->
+                        <div class="partner-item">LOGO 1</div>
+                        <div class="partner-item">LOGO 2</div>
+                        <div class="partner-item">LOGO 3</div>
+                        <div class="partner-item">LOGO 4</div>
+                        <div class="partner-item">LOGO 5</div>
+                        <div class="partner-item">LOGO 6</div>
+                        <div class="partner-item">LOGO 7</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: PROJECTS -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Projects</h2>
+                </div>
+
+                <div class="projects-tabs">
+                    <button class="tab-btn active" data-tab="web">Web Projects</button>
+                    <button class="tab-btn" data-tab="mobile">Mobile Apps</button>
+                    <button class="tab-btn" data-tab="uiux">UI/UX Design</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Web Projects -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-image"
+                            style="background-image: url('https://placehold.co/600x400/1f2937/10b981?text=E-Commerce');">
+                        </div>
+                        <div class="project-info">
+                            <h3>E-Commerce Platform</h3>
+                            <span>Full Stack Development</span>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="web">
+                        <div class="project-image"
+                            style="background-image: url('https://placehold.co/600x400/1f2937/10b981?text=SaaS+Dashboard');">
+                        </div>
+                        <div class="project-info">
+                            <h3>SaaS Dashboard</h3>
+                            <span>React & Node.js</span>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="web">
+                        <div class="project-image"
+                            style="background-image: url('https://placehold.co/600x400/1f2937/10b981?text=Corporate+Site');">
+                        </div>
+                        <div class="project-info">
+                            <h3>Corporate Site</h3>
+                            <span>Wordpress Custom Theme</span>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Projects -->
+                    <div class="project-card hidden" data-category="mobile">
+                        <div class="project-image"
+                            style="background-image: url('https://placehold.co/600x400/1f2937/10b981?text=Fitness+App');">
+                        </div>
+                        <div class="project-info">
+                            <h3>Fitness Tracker</h3>
+                            <span>Flutter App</span>
+                        </div>
+                    </div>
+                    <div class="project-card hidden" data-category="mobile">
+                        <div class="project-image"
+                            style="background-image: url('https://placehold.co/600x400/1f2937/10b981?text=Food+Delivery');">
+                        </div>
+                        <div class="project-info">
+                            <h3>Food Delivery</h3>
+                            <span>React Native</span>
+                        </div>
+                    </div>
+
+                    <!-- UI/UX Projects -->
+                    <div class="project-card hidden" data-category="uiux">
+                        <div class="project-image"
+                            style="background-image: url('https://placehold.co/600x400/1f2937/10b981?text=Banking+UI');">
+                        </div>
+                        <div class="project-info">
+                            <h3>Neo-Bank App</h3>
+                            <span>Figma Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: TESTIMONIALS -->
+        <section id="testimonials" class="section section-darker">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">What our clients say</h2>
+                    <p class="section-subtitle">"What our clients say about working with us"</p>
+                </div>
+
+                <div class="testimonial-slider">
+                    <div class="testimonial-card active">
+                        <div class="client-img">
+                            <img src="https://placehold.co/100x100/1f2937/10b981?text=JD" alt="Client">
+                        </div>
+                        <p class="client-text">"Devzur transformed our digital presence. Their team is incredibly
+                            talented and easy to work with. Highly recommended!"</p>
+                        <h4 class="client-name">John Doe</h4>
+                        <span class="client-role">CEO, TechStart</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="client-img">
+                            <img src="https://placehold.co/100x100/1f2937/10b981?text=AS" alt="Client">
+                        </div>
+                        <p class="client-text">"The marketing campaign they designed for us increased our engagement by
+                            200%. Simply amazing work."</p>
+                        <h4 class="client-name">Alice Smith</h4>
+                        <span class="client-role">Marketing Director, BrandCo</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="client-img">
+                            <img src="https://placehold.co/100x100/1f2937/10b981?text=RW" alt="Client">
+                        </div>
+                        <p class="client-text">"Professional, timely, and innovative. Devzur is the partner you want for
+                            complex software projects."</p>
+                        <h4 class="client-name">Robert Williams</h4>
+                        <span class="client-role">CTO, FinSols</span>
+                    </div>
+
+                    <div class="slider-controls">
+                        <button class="dot active" onclick="setSlide(0)"></button>
+                        <button class="dot" onclick="setSlide(1)"></button>
+                        <button class="dot" onclick="setSlide(2)"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Devzur. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
